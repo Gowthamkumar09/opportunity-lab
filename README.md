@@ -7,7 +7,7 @@
 
 **▶ Live demo:** https://gowthamkumar09.github.io/opportunity-lab/
 
-![OpportunityLab screenshot](Docs/screenshot.png)
+![OpportunityLab screenshot](Docs/opportunity-lab-home.png)
 
 ## Why this exists
 Most student founders pick an idea first and look for evidence later. OpportunityLab flips that: it helps you find problems worth solving, collect evidence, score ideas honestly, and reject weak ones early.
