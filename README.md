@@ -1,3 +1,5 @@
+> ✅ **Current version** — idea-validation site. Demo: [opportunity-lab-itch-feed](https://github.com/Gowthamkumar09/opportunity-lab-itch-feed).
+
 # 🔬 OpportunityLab
 
 **Discover real problems across India, and investigate them with evidence before you spend months building.**
